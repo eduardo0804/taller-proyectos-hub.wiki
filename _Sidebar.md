@@ -1,21 +1,19 @@
-## Navegación Principal
+## 🧭 Navegación Principal
 
-### 📋 Gestión y Metodología
-- [Metodología de Trabajo (SCRUM)](Metodologia)
-- [Bitácora de Sprints y Avances](Avances-Proyecto)
-- [Organización del Equipo (Roles y Áreas)](Organizacion-Equipo)
+### 🏠 Inicio
+- [Página Principal (Home)](Home)
 
-### ☁️ Legado Fia (Microsoft Azure)
-- [Arquitectura del Sistema (Legado)](Arquitectura-Legado)
-- [Stack Tecnológico y Herramientas](Stack-Legado)
-- [Presupuesto y Estimación de Costos Azure](Costos-Azure)
+### 🚀 Ecosistema de Proyectos
+- [Legado Fia (Azure)](Legado-Fia)
+- [NANUTECH (AWS)](Nanutech)
 
-### 🚛 NANUTECH (AWS Serverless)
-- [Arquitectura del Sistema (NANUTECH)](Arquitectura-Nanutech)
-- [Stack Tecnológico y Herramientas](Stack-Nanutech)
-- [Presupuesto y Estimación de Costos AWS](Costos-AWS)
+### 📅 Bitácora de Sprints
+- [Semana 1: Setup y Capacitación](Semana-1)
+- *Semanas 2 a 16 (Próximamente)*
 
-### 📚 Recursos del Equipo
-- [Material de Capacitación por Áreas](Capacitaciones)
-- [Glosario de Términos](Glosario)
-- [Reglas del Repositorio y GitFlow](Directrices-Git)
+### ☁️ Arquitectura y Nube
+- [Presupuestos y Costos Cloud](Presupuestos-Cloud)
+- [Herramientas por Área](Herramientas-Equipo)
+
+### 👥 Gestión de Equipo
+- [Organización y Roles](Organizacion-Equipo)
