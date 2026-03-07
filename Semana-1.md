@@ -1,4 +1,4 @@
-# Semana 1: Setup, Investigación y Presupuestos
+# Setup, Investigación y Presupuestos
 
 ## 📅 Periodo
 **Sprint 0 / Semana 1** (Inicio de Ciclo)
