@@ -1,35 +1,60 @@
-# Taller de Proyectos HUB - Wiki Oficial
+# Procesos de Gestión Académica (Legado Fia)
 
-## Bienvenido a la Wiki del HUB 🚀
-Este espacio documenta el desarrollo simultáneo de los proyectos **Legado Fia** y **NANUTECH**, desarrollados bajo el marco del curso de Taller de Proyectos (Ciclo 2026-I) de la Facultad de Ingeniería y Arquitectura (USMP).
+## Análisis AS IS vs TO BE (Línea Base Aprobada)
 
-## 📊 Estado Actual
-🌱 **Semana 1 de 16** - **Fase de Planificación, Setup y Capacitación**
+El análisis de procesos fue heredado y validado mediante la división del equipo en grupos especializados AS IS y TO BE, permitiendo identificar la problemática exacta que el sistema **Legado Fia** va a resolver.
 
-## 🎯 Proyectos en Curso
+## 📉 Procesos AS IS (Estado Actual)
 
-### 1. Legado Fia
-Sistema inteligente para la gestión y automatización de horarios académicos EPICS.
-* **Infraestructura:** Microsoft Azure
-* **Enfoque:** Centralización de procesos y única fuente de verdad documental.
-* **Documentación Base:** 📄 [Ver Análisis de Procesos AS-IS vs TO-BE](Procesos-Legado-Fia)
+**Identificación completa de procesos actuales** de la gestión de sílabos e información universitaria, documentando redundancias, trabajo manual y múltiples versiones desactualizadas.
 
-### 2. NANUTECH
-Sistema integral de gestión de flota de camiones, contratos y monitoreo GPS.
-* **Infraestructura:** AWS Cloud (Serverless)
-* **Enfoque:** Optimización del margen operativo y reducción de tiempos en registro.
-* *Nota: La documentación de procesos para este proyecto se encuentra en fase de levantamiento de información.*
+### Problemas Identificados:
+* Gestión manual de sílabos en Word/Excel/PDF.
+* Múltiples versiones desactualizadas de documentos.
+* Redundancia en la entrada de datos.
+* Falta de sincronización entre documentos académicos.
+* Riesgo alto de errores humanos.
+* Trabajo duplicado entre departamentos y coordinaciones.
 
-## 📈 Logros Recientes (Semana 1)
-Como parte del inicio del ciclo, el equipo de 36 integrantes ha logrado:
-* ✅ **Capacitación Técnica:** Cada integrante ha investigado y se ha capacitado en las herramientas específicas de su rol.
-* ✅ **Definición de Stack:** Selección de las tecnologías a utilizar en Frontend, Backend y Base de Datos.
-* ✅ **Presupuestos Cloud:** Los líderes han proyectado los costos operativos para el despliegue en AWS y Azure.
+## 🚀 Procesos TO BE (Estado Objetivo)
 
-## 📖 Cómo Usar Este Wiki
-* **Miembros del Equipo:** Consulten la sección de herramientas para lineamientos técnicos.
-* **Líderes:** Actualicen los avances semanalmente en la bitácora de Sprints.
-* **Evaluadores:** Revisen la arquitectura, procesos y presupuestos propuestos en sus respectivas secciones.
+**Procesos automatizados diseñados** para eliminar redundancia mediante la implementación de un modelo *Single Source of Truth* (Única Fuente de Verdad) en una base de datos centralizada.
+
+### Automatizaciones Planificadas:
+* Base de datos única como fuente de verdad.
+* Generación automática de sílabos en PDF.
+* Sincronización automática de sumillas en el catálogo.
+* Actualización automática de docentes por semestre.
+* Exportación multi-formato (para SUNEDU, Calidad, Acreditación).
+* Herencia automática de sílabos entre semestres.
+
+## 🔍 Brechas Identificadas
+
+**Análisis detallado** de las diferencias entre el estado actual y el objetivo, identificando las automatizaciones clave para la implementación en nuestros Sprints:
+
+* Necesidad de un CRUD automatizado para sílabos.
+* Integración requerida entre los distintos módulos del sistema.
+* Herencia automática de la información académica entre semestres.
+* Generación de reportes y exportaciones automáticas.
+* Control de versiones estricto para los planes de estudio.
+* Sincronización automática entre todos los documentos generados.
+
+## ✅ Estado de Validación
+
+El proceso de validación (realizado en el análisis previo al desarrollo actual) incluyó:
+* **División y Análisis:** Separación del equipo en grupos AS IS y TO BE para análisis paralelo.
+* **Refinamiento:** Múltiples iteraciones y consolidación de hallazgos.
+* **Aprobación:** Aprobación formal de procesos por todo el equipo y definición de criterios de aceptación.
+
+## 🎯 Impacto Esperado
+
+La implementación de los procesos TO BE a través de **Legado Fia** eliminará:
+* **80%** del trabajo manual repetitivo.
+* El riesgo de inconsistencias entre documentos formales.
+* El tiempo de generación de documentos (pasando de horas a minutos).
+* Los errores humanos en la transcripción de datos.
 
 ---
-*Última actualización: Marzo 2026* | *Equipo: 36 miembros estructurados en células ágiles*
+**Estado Actual:** Los procesos están completamente validados y sirven como los requerimientos core para la fase de desarrollo del Ciclo 2026-I.
+
+[← Volver al Home](Home)
