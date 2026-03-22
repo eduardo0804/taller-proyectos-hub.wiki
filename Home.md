@@ -12,37 +12,13 @@ Este espacio documenta el desarrollo simultáneo de los proyectos **Legado Fia**
 Sistema inteligente para la gestión y automatización de horarios académicos EPICS.
 * **Infraestructura:** Microsoft Azure
 * **Enfoque:** Centralización de procesos y única fuente de verdad documental.
-
-#### 🔄 Procesos de Gestión Académica: AS-IS vs TO-BE
-
-**Procesos AS-IS (Estado Actual)**
-Se ha realizado la identificación completa de los procesos actuales de gestión de sílabos universitarios, documentando el trabajo manual y las múltiples versiones desactualizadas.
-* **Problemas Identificados:**
-  * Gestión manual de sílabos en Word/Excel/PDF.
-  * Múltiples versiones desactualizadas de documentos.
-  * Redundancia en entrada de datos y falta de sincronización entre documentos.
-  * Riesgo alto de errores humanos y trabajo duplicado entre departamentos.
-
-**Procesos TO-BE (Estado Objetivo)**
-Procesos automatizados diseñados para eliminar la redundancia mediante la implementación de un *Single Source of Truth* en una base de datos única.
-* **Automatizaciones Planificadas:**
-  * Base de datos única como fuente de verdad.
-  * Generación automática de sílabos PDF y reportes de exportación (SUNEDU, Calidad, Acreditación).
-  * Sincronización automática de sumillas en catálogo y actualización de docentes por semestre.
-  * Herencia automática de sílabos entre semestres.
-
-**🌟 Impacto Esperado:**
-La implementación de estos procesos TO-BE eliminará el 80% del trabajo manual repetitivo, reducirá el riesgo de inconsistencias entre documentos y bajará el tiempo de generación de horas a minutos.
-
----
+* **Documentación Base:** 📄 [Ver Análisis de Procesos AS-IS vs TO-BE](Procesos-Legado-Fia)
 
 ### 2. NANUTECH
 Sistema integral de gestión de flota de camiones, contratos y monitoreo GPS.
 * **Infraestructura:** AWS Cloud (Serverless)
 * **Enfoque:** Optimización del margen operativo y reducción de tiempos en registro.
-* *(Nota: El levantamiento de información y análisis de procesos AS-IS / TO-BE de este proyecto se encuentra en desarrollo).*
-
----
+* *Nota: La documentación de procesos para este proyecto se encuentra en fase de levantamiento de información.*
 
 ## 📈 Logros Recientes (Semana 1)
 Como parte del inicio del ciclo, el equipo de 36 integrantes ha logrado:
@@ -52,8 +28,8 @@ Como parte del inicio del ciclo, el equipo de 36 integrantes ha logrado:
 
 ## 📖 Cómo Usar Este Wiki
 * **Miembros del Equipo:** Consulten la sección de herramientas para lineamientos técnicos.
-* **Líderes:** Actualicen los avances semanalmente en la bitácora correspondiente.
-* **Evaluadores:** Revisen la arquitectura, procesos y presupuestos propuestos en cada sección.
+* **Líderes:** Actualicen los avances semanalmente en la bitácora de Sprints.
+* **Evaluadores:** Revisen la arquitectura, procesos y presupuestos propuestos en sus respectivas secciones.
 
 ---
 *Última actualización: Marzo 2026* | *Equipo: 36 miembros estructurados en células ágiles*
