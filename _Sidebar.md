@@ -8,7 +8,7 @@
 - NANUTECH *(En levantamiento)*
 
 ### 📅 Bitácora del Proyecto
-- [Fase Pre-Sprint: Setup y Planificación](Semana-1)
+- *Fase Pre-Sprint: Setup y Planificación*
 - *Inicio de Sprints (Próximamente)*
 
 ### ☁️ Arquitectura y Nube
