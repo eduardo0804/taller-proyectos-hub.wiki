@@ -7,9 +7,9 @@
 - [Legado Fia: Análisis de Procesos](Procesos-Legado-Fia)
 - NANUTECH *(En levantamiento)*
 
-### 📅 Bitácora de Sprints
-- [Semana 1: Setup y Presupuestos](Semana-1)
-- *Semanas 2 a 16 (Próximamente)*
+### 📅 Bitácora del Proyecto
+- [Fase Pre-Sprint: Setup y Planificación](Semana-1)
+- *Inicio de Sprints (Próximamente)*
 
 ### ☁️ Arquitectura y Nube
 - Presupuestos y Costos Cloud *(Pronto)*
