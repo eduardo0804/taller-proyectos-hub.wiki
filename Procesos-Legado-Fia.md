@@ -1,5 +1,3 @@
-# Procesos de Gestión Académica (Legado Fia)
-
 ## Análisis AS IS vs TO BE (Línea Base Aprobada)
 
 El análisis de procesos fue heredado y validado mediante la división del equipo en grupos especializados AS IS y TO BE, permitiendo identificar la problemática exacta que el sistema **Legado Fia** va a resolver.
