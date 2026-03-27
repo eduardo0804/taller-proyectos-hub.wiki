@@ -4,7 +4,7 @@
 Este espacio documenta el desarrollo simultáneo de los proyectos **Legado Fia** y **NANUTECH**, desarrollados bajo el marco del curso de Taller de Proyectos (Ciclo 2026-I) de la Facultad de Ingeniería y Arquitectura (USMP).
 
 ## 📊 Estado Actual
-🌱 **Semana 3 de 16** - **Fase de Planificación, Setup y Capacitación (Pre-Sprint)**
+🌱 **Semana 4 de 16** - **Fase de Planificación, Setup y Capacitación (Pre-Sprint)**
 *Nota: El equipo se encuentra trabajando activamente en la cimentación, arquitectura y presupuestos del proyecto. Los Sprints oficiales de desarrollo de código iniciarán próximamente.*
 
 ## 🎯 Proyectos en Curso
