@@ -20,4 +20,4 @@
 - Herramientas por Área *(Pronto)*
 
 ### 👥 Gestión de Equipo
-- Organización y Roles *(Pronto)*
+- [Organización y Roles](Organizacion-Equipo)
