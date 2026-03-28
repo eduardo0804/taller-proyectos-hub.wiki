@@ -28,12 +28,11 @@ Sistema integral de gestión de flota de camiones, contratos y monitoreo GPS.
 Durante estas primeras semanas de inicio de ciclo, el equipo de 36 integrantes ha logrado avances fundamentales:
 * ✅ **Capacitación Técnica:** Cada integrante ha investigado y se ha capacitado en las herramientas específicas de su rol.
 * ✅ **Definición de Stack:** Selección de las tecnologías a utilizar en Frontend, Backend y Base de Datos.
-* ✅ **Presupuestos Cloud:** Los líderes han proyectado los costos operativos para el despliegue en AWS y Azure.
-* ✅ **Especificaciones Técnicas:** Documentación de requerimientos y alcance formalizada para ambos proyectos.
+* ✅ **Estructura de Trabajo:** Definición de roles, ceremonias y entregables del Sprint 0.
 
 ## 📖 Cómo Usar Este Wiki
-* **Miembros del Equipo:** Consulten la sección de herramientas para lineamientos técnicos.
-* **Líderes:** Actualicen los avances semanalmente en la bitácora.
+* **Miembros del Equipo:** Consulten la sección de [Organización y Roles](Organizacion-Equipo) para revisar sus entregables obligatorios.
+* **Líderes:** Asegúrense de cumplir con el DoD (Definition of Done) antes de solicitar actualización en la Wiki.
 * **Evaluadores:** Revisen la arquitectura, procesos y presupuestos propuestos en sus respectivas secciones.
 
 ---
