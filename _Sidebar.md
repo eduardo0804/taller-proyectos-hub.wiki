@@ -3,12 +3,16 @@
 ### 🏠 Inicio
 - [Página Principal (Home)](Home)
 
-### 🚀 Ecosistema de Proyectos
-- [Legado Fia: Análisis de Procesos](Procesos-Legado-Fia)
-- NANUTECH *(En levantamiento)*
+### 🎓 Proyecto: Legado Fia
+- [Análisis AS-IS y TO-BE](Procesos-Legado-Fia)
+- [Especificaciones Técnicas](Specs-Legado-Fia)
+
+### 🚛 Proyecto: NANUTECH
+- [Especificaciones Técnicas](Specs-Nanutech)
+- Análisis de Procesos *(En levantamiento)*
 
 ### 📅 Bitácora del Proyecto
-- *Fase Pre-Sprint: Setup y Planificación*
+- [Fase Pre-Sprint: Setup y Planificación](Semana-1)
 - *Inicio de Sprints (Próximamente)*
 
 ### ☁️ Arquitectura y Nube
