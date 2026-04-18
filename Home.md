@@ -1,39 +1,29 @@
 # Taller de Proyectos HUB - Wiki Oficial
 
 ## Bienvenido a la Wiki del HUB 🚀
-Este espacio documenta el desarrollo simultáneo de los proyectos **Legado Fia** y **NANUTECH**, desarrollados bajo el marco del curso de Taller de Proyectos (Ciclo 2026-I) de la Facultad de Ingeniería y Arquitectura (USMP).
+Este espacio documenta el desarrollo de los proyectos **Legado Fia** (Azure) y **NANUTECH** (AWS), desarrollados por el equipo de 36 integrantes bajo la metodología **Scrum**.
 
-## 📊 Estado Actual
-🌱 **Semana 4 de 16** - **Fase de Planificación, Setup y Capacitación (Pre-Sprint)**
-*Nota: El equipo se encuentra trabajando activamente en la cimentación, arquitectura y presupuestos del proyecto. Los Sprints oficiales de desarrollo de código iniciarán próximamente.*
+## 📊 Estado Actual del Ciclo
+🚀 **Semana 7 de 16**
+* **Sprints Completados:** Sprint 0 y Sprint 1 ✅
+* **Estado General:** Fase de desarrollo activo y validación de QA.
 
 ## 🎯 Proyectos en Curso
 
 ### 1. Legado Fia
-Sistema inteligente para la gestión y automatización de horarios académicos EPICS.
-* **Infraestructura:** Microsoft Azure
-* **Enfoque:** Centralización de procesos y única fuente de verdad documental.
-* **Documentación Base:** * 📄 [Ver Análisis de Procesos AS-IS vs TO-BE](Procesos-Legado-Fia)
-  * ⚙️ [Ver Especificaciones Técnicas](Specs-Legado-Fia)
+* **Foco:** Automatización académica EPICS.
+* **Hitos:** Login institucional y gestión de sílabos PDF operativos.
+* 📄 [Procesos AS-IS/TO-BE](Procesos-Legado-Fia) | ⚙️ [Especificaciones](Specs-Legado-Fia)
 
 ### 2. NANUTECH
-Sistema integral de gestión de flota de camiones, contratos y monitoreo GPS.
-* **Infraestructura:** AWS Cloud (Serverless)
-* **Enfoque:** Optimización del margen operativo y reducción de tiempos en registro.
-* **Documentación Base:**
-  * ⚙️ [Ver Especificaciones Técnicas](Specs-Nanutech)
-  * *Nota: La documentación de procesos se encuentra en fase de levantamiento.*
+* **Foco:** Gestión logística de flota serverless.
+* **Hitos:** App móvil de choferes y autenticación Cognito en nube.
+* 📄 [Procesos AS-IS/TO-BE](Procesos-Nanutech) | ⚙️ [Especificaciones](Specs-Nanutech)
 
-## 📈 Logros Recientes (Semanas 1 a 4)
-Durante estas primeras semanas de inicio de ciclo, el equipo de 36 integrantes ha logrado avances fundamentales:
-* ✅ **Capacitación Técnica:** Cada integrante ha investigado y se ha capacitado en las herramientas específicas de su rol.
-* ✅ **Definición de Stack:** Selección de las tecnologías a utilizar en Frontend, Backend y Base de Datos.
-* ✅ **Estructura de Trabajo:** Definición de roles, ceremonias y entregables del Sprint 0.
-
-## 📖 Cómo Usar Este Wiki
-* **Miembros del Equipo:** Consulten la sección de [Organización y Roles](Organizacion-Equipo) para revisar sus entregables obligatorios.
-* **Líderes:** Asegúrense de cumplir con el DoD (Definition of Done) antes de solicitar actualización en la Wiki.
-* **Evaluadores:** Revisen la arquitectura, procesos y presupuestos propuestos en sus respectivas secciones.
+## 📈 Logros al Final del Sprint 1
+* ✅ **Despliegue en Nube:** Ambos proyectos cuentan con entornos de Staging operativos en Azure y AWS.
+* ✅ **Integración de QA:** Más de 30 pruebas unitarias validadas por proyecto.
+* ✅ **Documentación Técnica:** Planos de arquitectura C4 y Diccionario de Datos finalizados.
 
 ---
-*Última actualización: Marzo 2026* | *Equipo: 36 miembros estructurados en células ágiles*
+*Última actualización: Abril 2026* | *Equipo: 36 miembros estructurados en células ágiles*
