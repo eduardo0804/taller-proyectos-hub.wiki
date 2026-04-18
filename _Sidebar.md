@@ -8,16 +8,13 @@
 - [Especificaciones Técnicas](Specs-Legado-Fia)
 
 ### 🚛 Proyecto: NANUTECH
+- [Análisis AS-IS y TO-BE](Procesos-Nanutech)
 - [Especificaciones Técnicas](Specs-Nanutech)
-- Análisis de Procesos *(En levantamiento)*
 
-### 📅 Bitácora del Proyecto
-- [Fase Pre-Sprint: Setup y Planificación](Semana-1)
-- *Inicio de Sprints (Próximamente)*
-
-### ☁️ Arquitectura y Nube
-- Presupuestos y Costos Cloud *(Pronto)*
-- Herramientas por Área *(Pronto)*
+### 📅 Bitácora de Sprints (HUB)
+- [Sprint 0: Setup y Arquitectura](Sprint-0)
+- [Sprint 1: Desarrollo Core y QA](Sprint-1)
+- *Sprints 2 al 4 (Próximamente)*
 
 ### 👥 Gestión de Equipo
 - [Organización y Roles](Organizacion-Equipo)
