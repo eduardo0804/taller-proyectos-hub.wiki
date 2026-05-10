@@ -11,10 +11,14 @@
 - [Análisis AS-IS y TO-BE](Procesos-Nanutech)
 - [Especificaciones Técnicas](Specs-Nanutech)
 
+### 🔄 Proceso Scrum
+- [Flujo de Trabajo HUB](Proceso-Scrum)
+
 ### 📅 Bitácora de Sprints (HUB)
 - [Sprint 0: Setup y Arquitectura](Sprint-0)
 - [Sprint 1: Desarrollo Core y QA](Sprint-1)
-- *Sprints 2 al 4 (Próximamente)*
+- [Sprint 2: Despliegue, Contratos y GPS](Sprint-2)
+- *Sprint 3 (Próximamente)*
 
 ### 👥 Gestión de Equipo
 - [Organización y Roles](Organizacion-Equipo)
