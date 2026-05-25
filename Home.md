@@ -21,13 +21,13 @@ Este espacio documenta el desarrollo de los proyectos **Legado Fia** (Azure) y *
 
 * **Foco:** Automatización académica EPICS.
 * **Hitos Sprint 3:** Rediseño integral de vistas de Docente y Director, y validación de 13 HUs (HU09 - HU22) relacionadas con la gestión, evaluación y revisión académica del sílabo.
-* 📄 [[Procesos AS-IS/TO-BE](Procesos-Legado-Fia)] | ⚙️ [[Especificaciones](https://claude.ai/chat/Specs-Legado-Fia)](Specs-Legado-Fia)
+* 📄 [[Procesos AS-IS/TO-BE](Procesos-Legado-Fia)] | ⚙️ [[Especificaciones](Specs-Legado-Fia)]
 
 ### 2. NANUTECH
 
 * **Foco:** Gestión logística de flota serverless.
 * **Hitos Sprint 3:** Desarrollo de interfaces móviles nativas (App Chofer) con autenticación JWT, cronómetro de jornada y sistema de auxilio SOS mitigador de falsos positivos.
-* 📄 [[Procesos AS-IS/TO-BE](https://claude.ai/chat/Procesos-Nanutech)](Procesos-Nanutech) | ⚙️ [[Especificaciones](https://claude.ai/chat/Specs-Nanutech)](Specs-Nanutech)
+* 📄 [[Procesos AS-IS/TO-BE](Procesos-Nanutech)] | ⚙️ [[Especificaciones](Specs-Nanutech)]
 
 ---
 
