@@ -18,7 +18,7 @@
 - [Sprint 0: Setup y Arquitectura](Sprint-0)
 - [Sprint 1: Desarrollo Core y QA](Sprint-1)
 - [Sprint 2: Despliegue, Contratos y GPS](Sprint-2)
-- *Sprint 3 (Próximamente)*
+- [Sprint 3: Gestión del Sílabo y App Móvil](Sprint-3)
 
 ### 👥 Gestión de Equipo
 - [Organización y Roles](Organizacion-Equipo)
