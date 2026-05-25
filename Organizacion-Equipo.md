@@ -242,17 +242,3 @@ Garantiza que el software cumpla con los estándares de calidad y los criterios 
 | Tafur Trujillo Víctor Manuel | Team DevSecOps |
 | Hernández Ramírez Luis Alberto | Team QA |
 | Morales Flores Oskar André | Team QA |
-
-### Roles Transversales (Ambos Proyectos)
-
-| Integrante | Rol |
-|---|---|
-| Chamochumbi Salinas Aldo André | Scrum Master |
-| Chuquicaja Palacios Verónica Sofía | Líder QA |
-| Escalante Maguiña Jair Josué | Líder DevSecOps |
-| Huamán Carlos Abraham Jeremías | Líder Front-End |
-| Lázaro Bravo Jesús Eduardo | Líder Gestor de Contenido |
-| Lezma Chuchón Samantha Alejandra | Team Arquitectura |
-| Palomino Zarate Pedro Armando Eduardo | Líder Ingeniero de Nube |
-| Quezada Pichihua Ronald Nicolás | Team Ingeniero de Nube |
-| Rodríguez de la Roca Julio Daniel | Arquitecto / Líder Back-End |
